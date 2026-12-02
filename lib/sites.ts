@@ -51,6 +51,15 @@ export const SITES: SiteConfig[] = [
     brandName: "FTN Solutions",
     brandRegex: /\bftn[\s-]?solutions?\b/i,
   },
+  {
+    label: "Cap Canaries — Domaine complet",
+    shortLabel: "capcanaries · domaine",
+    value: "sc-domain:capcanaries.fr",
+    group: "CAPCANARIES.FR",
+    color: "#c2410c",
+    brandName: "Cap Canaries",
+    brandRegex: /\bcap[\s-]?canaries\b/i,
+  },
 ];
 
 export const DEFAULT_SITE = SITES[0];
